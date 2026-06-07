@@ -1,0 +1,43 @@
+﻿@page "/masterlist"
+
+@inject NavigationManager NavigationManager
+
+<div class="masterlist-container">
+    <MudStack Class="mt-20">
+        <h1>Masterlist</h1>
+        <p>Core System Configuration</p>
+        <MudGrid Spacing="3">
+            @foreach (var item in items)
+            {
+                <MudItem xs="12" sm="6" md="4">
+                    <MudPaper
+                        Height="160px"
+                        Class="d-flex justify-center align-center"
+                        Style="cursor:pointer;"
+                        @onclick="() => NavigationManager.NavigateTo(item.Route)"
+                    >
+                        <MudText Typo="Typo.h4">@item.Name.ToUpper()</MudText>
+                    </MudPaper>
+                </MudItem>
+            }
+        </MudGrid>
+    </MudStack>
+</div>
+
+@code {
+    public class MasterlistItems
+    {
+        public required string Name { get; set; }
+        public required string Route { get; set; }
+    }
+
+    List<MasterlistItems> items = new List<MasterlistItems>()
+    {
+        new MasterlistItems() { Name = "Products", Route = "/masterlist/products" },
+        new MasterlistItems() { Name = "Categories", Route = "/masterlist/categories" },
+        new MasterlistItems() { Name = "Suppliers", Route = "/masterlist/suppliers" },
+        new MasterlistItems() { Name = "Customers", Route = "/masterlist/customers" },
+        new MasterlistItems() { Name = "Employees", Route = "/masterlist/employees" },
+        new MasterlistItems() { Name = "Shippers", Route = "/masterlist/shippers" }
+    };
+}

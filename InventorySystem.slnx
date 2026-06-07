@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="Application/Application.csproj" Id="26148613-00f1-4ee8-a3b4-a72dae9cf97f" />
+  <Project Path="Domain/Domain.csproj" Id="c81a316b-8062-4848-9dce-2b07c29744e7" />
+  <Project Path="Infrastructure/Infrastructure.csproj" Id="1cb562e5-1f51-4e60-aa1a-a052be371920" />
+  <Project Path="InventorySystem/InventorySystem.csproj" />
+</Solution>

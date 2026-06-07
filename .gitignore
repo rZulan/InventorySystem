@@ -1,0 +1,60 @@
+appsettings.json
+appsettings.Development.json
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# IDEs
+.vscode/
+*.code-workspace
+.idea/
+
+# Build / output
+bin/
+obj/
+artifacts/
+publish/
+out/
+TestResults/
+
+# NuGet / packages
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+
+# DotNet generated files
+*.dotCover
+*.coverage
+*.coveragexml
+
+# Blazor / WebAssembly generated files
+wwwroot/_framework/
+wwwroot/service-worker-assets.js
+wwwroot/service-worker.published.js
+
+# Node / frontend
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# User secrets / certificates / keys
+secrets.json
+*.pfx
+*.key
+
+# Databases
+*.mdf
+*.ldf
+*.sqlite
+*.db
+
+# Misc
+.DS_Store
+*.log
+*.cache

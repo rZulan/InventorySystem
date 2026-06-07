@@ -1,0 +1,7 @@
+﻿.masterlist-container ::deep .mud-paper {
+    transition: 250ms ease-in-out;
+}
+
+.masterlist-container ::deep .mud-paper:hover {
+    transform: scale(1.025);
+}
